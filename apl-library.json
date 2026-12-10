@@ -1,0 +1,20 @@
+{
+  "name": "justext",
+  "package": "jusText",
+  "version": "1.0.0",
+  "title": "مكتبة justext للغة APL",
+  "description": "مكتبة justext للغة APL. كلمات عربية للغة APL تلف حزمة justext.",
+  "entry": "justext_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jusText"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "justext"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-justext"
+}
