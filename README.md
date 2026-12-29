@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة justext للغة APL
 
 مكتبة justext للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `justext`.
